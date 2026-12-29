@@ -35,11 +35,11 @@ A Service Catalog workflow that makes access to business applications approved a
 
 | Item | Details |
 |---|---|
-| Project | 05: Access Request Approval Automation |
+| Project | Access Request Approval Automation |
 | Category | Catalog |
 | Level | Intermediate |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
+| Author | BOMMANA LOKESH KUMAR |
 | ServiceNow release | YOUR RELEASE |
 | Repository | `servicenow-project-05-access-request-approval` |
 
