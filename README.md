@@ -40,8 +40,8 @@ A Service Catalog workflow that makes access to business applications approved a
 | Level | Intermediate |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
 | Author | BOMMANA LOKESH KUMAR |
-| ServiceNow release | YOUR RELEASE |
-| Repository | `servicenow-project-05-access-request-approval` |
+| ServiceNow release | BRAZIL |
+| Repository | `servicenow-project-access-request-approval` |
 
 ## Business problem
 
